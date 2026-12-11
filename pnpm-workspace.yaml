@@ -1,0 +1,15 @@
+packages:
+  - cli/
+  - runtimes/web/
+  - runtimes/web/webrtc-signal-server/
+  - devtools/web/
+allowBuilds:
+  "@parcel/watcher": true
+  aws-sdk: true
+  es5-ext: true
+  esbuild: true
+  serverless: true
+tasks:
+  build:
+    dependsOn:
+      - ^build
